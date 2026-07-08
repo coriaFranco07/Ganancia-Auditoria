@@ -1,0 +1,56 @@
+[
+  {
+    "diferencia": -0.01,
+    "estado": "analisis_completado",
+    "excel": "Review_Netser_Legajo_67_062026.xlsx",
+    "golden": "netser_062026.python.golden.json",
+    "sha256_excel": "709acd845c94a23d3bb2de12d4a3c1743b0557dffe1c7c3f1a3eea3e4436e3a5",
+    "sha256_golden": "52b0eaf403c09e045698626110a2b84d29b8ad027fa8336548748eb42a742029",
+    "veredicto": "CORRECTO"
+  },
+  {
+    "diferencia": -0.01,
+    "estado": "analisis_completado",
+    "excel": "Review_Marinaro_Legajo_1_062026.xlsx",
+    "golden": "marinaro_062026.python.golden.json",
+    "sha256_excel": "07812acdd3d60ffcfaebec3c7170c8cfd8683fac3265bb020480c3ff7904574d",
+    "sha256_golden": "6c235813614fdc8ac97f653e63666476870204d15ec3ad9c8322589ddc824222",
+    "veredicto": "CORRECTO"
+  },
+  {
+    "diferencia": -1000.0,
+    "estado": "analisis_completado",
+    "excel": "Review_CasoPrueba_Legajo_99_062026.xlsx",
+    "golden": "caso_prueba_error_062026.python.golden.json",
+    "sha256_excel": "5522094299fabc7eeba7b9b6f01302bad6a4053a7763a59ceba87239e4484830",
+    "sha256_golden": "e05d24ee39e9bb2cacc60bae3813d7d345024e3d14bd0650d1cd69d3332d8612",
+    "veredicto": "CON_ERRORES_CRITICOS"
+  },
+  {
+    "diferencia": 0.0,
+    "estado": "analisis_completado",
+    "excel": "Review_CasoPrueba_Legajo_99_062026_CORRECTO.xlsx",
+    "golden": "caso_prueba_correcto_062026.python.golden.json",
+    "sha256_excel": "da89e781b2f433312df3feaf6467a45f6f711cbe20a6a8e16b5a9706b72ab20b",
+    "sha256_golden": "decc98e7519e5a87a213ca4075a4b1e85eea4c4d374f898867e152444d4b14aa",
+    "veredicto": "CORRECTO"
+  },
+  {
+    "diferencia": 0.0,
+    "estado": "analisis_completado",
+    "excel": "Review_PruebaIntegral_Legajo_303_062026.xlsx",
+    "golden": "prueba_integral_303_062026.python.golden.json",
+    "sha256_excel": "9721669259d56add425c70027e250fc13aea779faff25fa51958b4870311fcda",
+    "sha256_golden": "fe194bd00361a97e6e3bfaf9ca377ace878efc7aab025cf415dc7a6836e116af",
+    "veredicto": "CORRECTO"
+  },
+  {
+    "diferencia": -652835.15,
+    "estado": "analisis_completado",
+    "excel": "CMuniz_Legajo_180_M062026.xlsx",
+    "golden": "cmuniz_180_062026.python.golden.json",
+    "sha256_excel": "ff578ea366d1ed9fdd21d3bc3396a0ffa29c52ffe424a0b009b9345c22f19f7d",
+    "sha256_golden": "91dc4be40bb4aaf930b298c264b3bf766398cca64fe6ad88d64413d9a842b4ca",
+    "veredicto": "CON_HALLAZGOS_MENORES"
+  }
+]

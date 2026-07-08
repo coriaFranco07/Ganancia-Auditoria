@@ -1,0 +1,2272 @@
+{
+  "analisis_sac": {
+    "advertencias": [],
+    "confianza": "alta",
+    "modalidad": "percibido",
+    "motivo": "La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual."
+  },
+  "calculo": {
+    "acumulados": {
+      "deducciones_art30_acumuladas": 16185246.24,
+      "deducciones_generales_basicas": 2000000.0,
+      "deducciones_personales_acumuladas": 9095000.0,
+      "total_haberes_no_habituales": 3000000.0,
+      "total_remuneraciones_con_aporte": 53500000.0,
+      "total_remuneraciones_otras_empresas": 3000000.0,
+      "total_remuneraciones_sin_aporte": 3000000.0,
+      "total_sac": 0.0
+    },
+    "deducciones_art30": 16185246.24,
+    "deducciones_generales": 2000000.0,
+    "deducciones_personales": 9095000.0,
+    "diferencia_retencion": 0.0,
+    "ganancia_neta_base": 35219753.76,
+    "impuesto_determinado_calculado": 9031864.24,
+    "impuesto_sobre_excedente": 1695503.87,
+    "origen_total_ingresos": "papel_trabajo",
+    "retencion_calculada": 3444360.79,
+    "retencion_excel": 3444360.79,
+    "retenciones_anteriores": 5587503.45,
+    "total_ingresos_composicion": {
+      "haberes_no_habituales": 3000000.0,
+      "origen": "papel_trabajo",
+      "remuneraciones_con_aporte": 53500000.0,
+      "remuneraciones_otras_empresas": 3000000.0,
+      "remuneraciones_sin_aporte": 3000000.0,
+      "sac_computable": 0.0,
+      "total_ingresos_usado": 62500000.0
+    },
+    "total_ingresos_usado": 62500000.0,
+    "tramo_escala": {
+      "excedente_sobre_minimo": 4844296.78,
+      "importe_fijo": 7336360.37,
+      "maximo": null,
+      "minimo": 30375456.98,
+      "porcentaje": 35.0,
+      "tramo": 8
+    }
+  },
+  "cobertura_reporte": {
+    "criterio_porcentaje": "40% Excel actual + hasta 30% datos complementarios; el 30% restante corresponde a fuentes avanzadas aun no integradas.",
+    "datos_complementarios": [],
+    "datos_excel": [
+      "metadata_basica",
+      "acumuladores_mensuales",
+      "ganancia_neta_fila35",
+      "retencion_practicada",
+      "impuesto_calculado",
+      "porcentaje_aplicado",
+      "sac",
+      "remuneraciones_con_aporte",
+      "deducciones_art30"
+    ],
+    "datos_faltantes": [
+      "datos_cliente.cliente_cuit",
+      "datos_cliente.modalidad_sac",
+      "datos_cliente.modo_saldo_favor",
+      "datos_cliente.poliza_seguro_cobra_sobre_sac",
+      "datos_cliente.cct_default",
+      "datos_cliente.zona_geografica_default",
+      "datos_legajo.legajo_numero",
+      "datos_legajo.empleado_cuil",
+      "datos_legajo.fecha_ingreso",
+      "datos_legajo.fecha_egreso",
+      "datos_legajo.zona_geografica",
+      "datos_legajo.regimen_previsional",
+      "datos_legajo.cct_aplicable",
+      "datos_legajo.categoria",
+      "datos_legajo.situacion_revista",
+      "datos_legajo.cargas_familia_conyuge",
+      "datos_legajo.cargas_familia_cant_hijos",
+      "datos_legajo.cargas_familia_otras",
+      "datos_legajo.tiene_otros_empleadores",
+      "siradig_detallado",
+      "contexto_normativo_oficial",
+      "historial_retenciones_efectivas",
+      "novedades_mes",
+      "ajuste_final"
+    ],
+    "porcentaje_cobertura_aproximado": 40,
+    "tipo_analisis": "ANALISIS_BASICO",
+    "validaciones_ejecutables": [
+      "V6",
+      "V8"
+    ],
+    "validaciones_no_ejecutables": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V7",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21"
+    ]
+  },
+  "cobertura_validaciones": {
+    "evaluadas": 2,
+    "nivel_cobertura": "ANALISIS_BASICO",
+    "no_evaluadas": 19,
+    "total_catalogo": 21,
+    "validaciones": [
+      {
+        "afecta_veredicto": false,
+        "codigo": "V1",
+        "datos_faltantes": [
+          "papel_trabajo.ganancia_neta"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.ganancia_neta. Fuentes sugeridas: EXCEL.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "EXCEL"
+        ],
+        "nombre": "Sincronizacion fila 35 vs papel de trabajo",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V2",
+        "datos_faltantes": [
+          "sac_bruto_cobrado",
+          "sac_anulacion_provisiones",
+          "papel_trabajo.total_ingresos_composicion"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: sac_bruto_cobrado, sac_anulacion_provisiones, papel_trabajo.total_ingresos_composicion. Fuentes sugeridas: EXCEL, CONFIG_CLIENTE.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "EXCEL",
+          "CONFIG_CLIENTE"
+        ],
+        "nombre": "Composicion correcta del Total Ingresos",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V3",
+        "datos_faltantes": [
+          "papel_trabajo_completo"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo_completo. Fuentes sugeridas: EXCEL.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "EXCEL"
+        ],
+        "nombre": "Cadena aritmetica del papel de trabajo",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V4",
+        "datos_faltantes": [
+          "papel_trabajo.tramo_declarado",
+          "escala_art94_oficial_versionada"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.tramo_declarado, escala_art94_oficial_versionada. Fuentes sugeridas: EXCEL, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "EXCEL",
+          "NORMATIVA"
+        ],
+        "nombre": "Escala Art. 94 aplicada correctamente",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V5",
+        "datos_faltantes": [
+          "regimen_previsional",
+          "topes_previsionales_vigentes"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: regimen_previsional, topes_previsionales_vigentes. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS",
+          "NORMATIVA"
+        ],
+        "nombre": "Consistencia de aportes personales",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": true,
+        "codigo": "V6",
+        "datos_faltantes": [],
+        "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+        "estado": "OK",
+        "fuentes_sugeridas": [],
+        "nombre": "12va parte del Art. 30",
+        "origenes_datos": [
+          "EXCEL"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V7",
+        "datos_faltantes": [
+          "siradig_detallado",
+          "contexto_normativo.topes_por_rubro"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "SIRADIG",
+          "NORMATIVA"
+        ],
+        "nombre": "Familia de topes por rubro",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ],
+        "subvalidaciones": [
+          {
+            "codigo": "V7.a_gastos_medicos",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.b_cuota_medico_asistencial",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.c_gastos_educativos",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.d_servicios_domesticos",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.e_alquileres_inquilino",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.f_donaciones",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.g_seguros",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.h_intereses_hipotecarios",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          },
+          {
+            "codigo": "V7.i_metodo_imputacion",
+            "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+            "estado": "NO_EVALUADA"
+          }
+        ]
+      },
+      {
+        "afecta_veredicto": true,
+        "codigo": "V8",
+        "datos_faltantes": [],
+        "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+        "estado": "OK",
+        "fuentes_sugeridas": [],
+        "nombre": "Coherencia de la modalidad SAC",
+        "origenes_datos": [
+          "EXCEL",
+          "INFERIDO"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V9",
+        "datos_faltantes": [
+          "config_cliente.poliza_seguro_cobra_sobre_sac"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: config_cliente.poliza_seguro_cobra_sobre_sac. Fuentes sugeridas: CONFIG_CLIENTE.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "CONFIG_CLIENTE"
+        ],
+        "nombre": "Sobreprima de seguro sobre SAC",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V10",
+        "datos_faltantes": [
+          "papel_trabajo.retencion_efectiva",
+          "config_cliente.modo_saldo_favor"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.retencion_efectiva, config_cliente.modo_saldo_favor. Fuentes sugeridas: CONFIG_CLIENTE, HISTORIAL_LIQUIDACIONES.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "CONFIG_CLIENTE",
+          "HISTORIAL_LIQUIDACIONES"
+        ],
+        "nombre": "Saldo a favor enmascarado",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V11",
+        "datos_faltantes": [
+          "novedades_mes.hnh",
+          "modalidad_hnh",
+          "distribucion_efectiva_por_mes"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: novedades_mes.hnh, modalidad_hnh, distribucion_efectiva_por_mes. Fuentes sugeridas: NOVEDADES, CONFIG_CLIENTE.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "NOVEDADES",
+          "CONFIG_CLIENTE"
+        ],
+        "nombre": "HNH prorrateado desde el mes de pago",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V12",
+        "datos_faltantes": [
+          "historial_retenciones",
+          "escala_art94_por_mes"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: historial_retenciones, escala_art94_por_mes. Fuentes sugeridas: HISTORIAL_LIQUIDACIONES, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "HISTORIAL_LIQUIDACIONES",
+          "NORMATIVA"
+        ],
+        "nombre": "Cambio de tramo intra-anio",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V13",
+        "datos_faltantes": [
+          "legajo_empleado.fecha_ingreso",
+          "legajo_empleado.fecha_egreso"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.fecha_ingreso, legajo_empleado.fecha_egreso. Fuentes sugeridas: MODULO_LEGAJOS.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS"
+        ],
+        "nombre": "Proporcionalizacion por ingreso o egreso",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V14",
+        "datos_faltantes": [
+          "legajo_empleado.otros_empleadores",
+          "siradig_detallado"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.otros_empleadores, siradig_detallado. Fuentes sugeridas: MODULO_LEGAJOS, SIRADIG.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS",
+          "SIRADIG"
+        ],
+        "nombre": "Multiempleo y agente de retencion unico",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V15",
+        "datos_faltantes": [
+          "legajo_empleado.zona_geografica",
+          "parametros_por_zona"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.zona_geografica, parametros_por_zona. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS",
+          "NORMATIVA"
+        ],
+        "nombre": "Zona geografica",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V16",
+        "datos_faltantes": [
+          "legajo_empleado.regimen_previsional",
+          "tabla_regimenes_previsionales"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.regimen_previsional, tabla_regimenes_previsionales. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS",
+          "NORMATIVA"
+        ],
+        "nombre": "Regimen previsional diferencial",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V17",
+        "datos_faltantes": [
+          "contexto_normativo.ripte",
+          "escala_art94_por_vigencia"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: contexto_normativo.ripte, escala_art94_por_vigencia. Fuentes sugeridas: NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "NORMATIVA"
+        ],
+        "nombre": "Actualizacion semestral RIPTE",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V18",
+        "datos_faltantes": [
+          "log_calculo.topes_aplicados",
+          "contexto_normativo.orden_topes"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: log_calculo.topes_aplicados, contexto_normativo.orden_topes. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "SIRADIG",
+          "NORMATIVA"
+        ],
+        "nombre": "Interaccion de topes de deducciones",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V19",
+        "datos_faltantes": [
+          "ajuste_final",
+          "siradig_definitivo",
+          "historial_retenciones"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: ajuste_final, siradig_definitivo, historial_retenciones. Fuentes sugeridas: HISTORIAL_LIQUIDACIONES, SIRADIG, NOVEDADES.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "HISTORIAL_LIQUIDACIONES",
+          "SIRADIG",
+          "NOVEDADES"
+        ],
+        "nombre": "Ajuste anual de diciembre",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V20",
+        "datos_faltantes": [
+          "ajuste_final.egreso",
+          "conceptos_egreso",
+          "parametros_indemnizatorios"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: ajuste_final.egreso, conceptos_egreso, parametros_indemnizatorios. Fuentes sugeridas: MODULO_LEGAJOS, NOVEDADES, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "MODULO_LEGAJOS",
+          "NOVEDADES",
+          "NORMATIVA"
+        ],
+        "nombre": "Liquidacion final por egreso",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      },
+      {
+        "afecta_veredicto": false,
+        "codigo": "V21",
+        "datos_faltantes": [
+          "novedades_mes.clasificacion_fiscal",
+          "fundamento_normativo_por_concepto"
+        ],
+        "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: novedades_mes.clasificacion_fiscal, fundamento_normativo_por_concepto. Fuentes sugeridas: NOVEDADES, NORMATIVA.",
+        "estado": "NO_EVALUADA",
+        "fuentes_sugeridas": [
+          "NOVEDADES",
+          "NORMATIVA"
+        ],
+        "nombre": "Exenciones Art. 26 LIG",
+        "origenes_datos": [
+          "NO_DISPONIBLE"
+        ]
+      }
+    ],
+    "version": "CONTROLADOR_GANANCIAS_1.0_2026-07"
+  },
+  "contexto_complementario": {
+    "campos_faltantes": [
+      "datos_cliente.cliente_cuit",
+      "datos_cliente.modalidad_sac",
+      "datos_cliente.modo_saldo_favor",
+      "datos_cliente.poliza_seguro_cobra_sobre_sac",
+      "datos_cliente.cct_default",
+      "datos_cliente.zona_geografica_default",
+      "datos_legajo.legajo_numero",
+      "datos_legajo.empleado_cuil",
+      "datos_legajo.fecha_ingreso",
+      "datos_legajo.fecha_egreso",
+      "datos_legajo.zona_geografica",
+      "datos_legajo.regimen_previsional",
+      "datos_legajo.cct_aplicable",
+      "datos_legajo.categoria",
+      "datos_legajo.situacion_revista",
+      "datos_legajo.cargas_familia_conyuge",
+      "datos_legajo.cargas_familia_cant_hijos",
+      "datos_legajo.cargas_familia_otras",
+      "datos_legajo.tiene_otros_empleadores"
+    ],
+    "campos_informados": [],
+    "datos_cliente": {},
+    "datos_contexto": {
+      "fuente_datos": "manual"
+    },
+    "datos_legajo": {},
+    "origen": "MANUAL"
+  },
+  "contexto_normativo": {
+    "advertencia": "Valores tomados de spec2. Validar contra normativa oficial antes de producción.",
+    "es_oficial": false,
+    "escala_art94": [
+      {
+        "importe_fijo": 0.0,
+        "maximo": 3375056.0,
+        "minimo": 0.0,
+        "porcentaje": 5.0,
+        "tramo": 1
+      },
+      {
+        "importe_fijo": 168752.8,
+        "maximo": 6750113.0,
+        "minimo": 3375056.0,
+        "porcentaje": 9.0,
+        "tramo": 2
+      },
+      {
+        "importe_fijo": 472508.73,
+        "maximo": 10125170.0,
+        "minimo": 6750113.0,
+        "porcentaje": 12.0,
+        "tramo": 3
+      },
+      {
+        "importe_fijo": 877515.57,
+        "maximo": 13500227.0,
+        "minimo": 10125170.0,
+        "porcentaje": 15.0,
+        "tramo": 4
+      },
+      {
+        "importe_fijo": 2375035.73,
+        "maximo": 20250339.0,
+        "minimo": 13500203.1,
+        "porcentaje": 27.0,
+        "tramo": 5
+      },
+      {
+        "importe_fijo": 4199916.71,
+        "maximo": 27000451.0,
+        "minimo": 20250339.0,
+        "porcentaje": 30.0,
+        "tramo": 6
+      },
+      {
+        "importe_fijo": 6224950.58,
+        "maximo": 30375456.98,
+        "minimo": 27000451.0,
+        "porcentaje": 32.0,
+        "tramo": 7
+      },
+      {
+        "importe_fijo": 7336360.37,
+        "maximo": null,
+        "minimo": 30375456.98,
+        "porcentaje": 35.0,
+        "tramo": 8
+      }
+    ],
+    "estado_validacion": "PENDIENTE_VALIDACION_NORMATIVA",
+    "fuente": "spec2-controlador-ganancias-4ta.md - Anexo A",
+    "periodo_fiscal": 2026,
+    "vigencia_desde": "2026-01-01",
+    "vigencia_hasta": "2026-06-30"
+  },
+  "controles_tecnicos": [
+    {
+      "afecta_veredicto": true,
+      "codigo": "CTRL_CONCILIACION_RETENCION",
+      "codigo_legacy": "V10_RETENCION",
+      "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+      "estado": "OK"
+    },
+    {
+      "afecta_veredicto": false,
+      "bruto_mensual": 12500000.0,
+      "codigo": "CTRL_TOPE_LCT_35",
+      "codigo_legacy": "V11_TOPE_LCT_35",
+      "detalle": "La retencion calculada no supera el 35% del bruto mensual.",
+      "estado": "OK",
+      "excedente_sobre_tope": 0.0,
+      "retencion_calculada": 3444360.79,
+      "tope_35": 4375000.0
+    }
+  ],
+  "detalle_mensual": [
+    {
+      "acumulado_usado": "Enero",
+      "calculo": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1275000.0,
+        "diferencia_retencion": 0.0,
+        "ganancia_neta_base": 4194125.63,
+        "impuesto_determinado": 242469.07,
+        "impuesto_sobre_excedente": 73716.27,
+        "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+        "retencion_calculada": 242469.07,
+        "retencion_informada": 242469.07,
+        "retenciones_anteriores": 0.0,
+        "total_ingresos": 7500000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 0.0,
+          "origen": "reconstruido_desde_base_y_deducciones",
+          "remuneraciones_con_aporte": 7500000.0,
+          "remuneraciones_otras_empresas": 500000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 8500000.0
+        },
+        "total_ingresos_usado": 8500000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 819069.63,
+          "importe_fijo": 168752.8,
+          "maximo": 6750113.0,
+          "minimo": 3375056.0,
+          "porcentaje": 9.0,
+          "tramo": 2
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1275000.0,
+        "ganancia_neta_fila35": 4194125.63,
+        "impuesto_calculado_excel": 242469.07,
+        "inssjp": 225000.0,
+        "jubilacion": 825000.0,
+        "obra_social": 225000.0,
+        "porcentaje": 9.0,
+        "remuneraciones_con_aporte": 7500000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 242469.07,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": false,
+      "estado": "referencia",
+      "mes": 1,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Enero",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+          "estado": "INFORMATIVA"
+        }
+      ],
+      "veredicto": "INFORMATIVO"
+    },
+    {
+      "acumulado_usado": "Enero + Febrero",
+      "calculo": {
+        "deducciones_art30": 5395082.08,
+        "deducciones_generales": 666666.66,
+        "deducciones_personales": 2635000.0,
+        "diferencia_retencion": 0.0,
+        "ganancia_neta_base": 8803251.26,
+        "impuesto_determinado": 718885.32,
+        "impuesto_sobre_excedente": 246376.59,
+        "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+        "retencion_calculada": 476416.25,
+        "retencion_informada": 476416.25,
+        "retenciones_anteriores": 242469.07,
+        "total_ingresos": 15500000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 0.0,
+          "origen": "reconstruido_desde_base_y_deducciones",
+          "remuneraciones_con_aporte": 15500000.0,
+          "remuneraciones_otras_empresas": 1000000.0,
+          "remuneraciones_sin_aporte": 1000000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 17500000.0
+        },
+        "total_ingresos_usado": 17500000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 2053138.26,
+          "importe_fijo": 472508.73,
+          "maximo": 10125170.0,
+          "minimo": 6750113.0,
+          "porcentaje": 12.0,
+          "tramo": 3
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1360000.0,
+        "ganancia_neta_fila35": 8803251.26,
+        "impuesto_calculado_excel": 718885.32,
+        "inssjp": 240000.0,
+        "jubilacion": 880000.0,
+        "obra_social": 240000.0,
+        "porcentaje": 12.0,
+        "remuneraciones_con_aporte": 8000000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 476416.25,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": false,
+      "estado": "referencia",
+      "mes": 2,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Febrero",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+          "estado": "INFORMATIVA"
+        }
+      ],
+      "veredicto": "INFORMATIVO"
+    },
+    {
+      "acumulado_usado": "Enero + Febrero + Marzo",
+      "calculo": {
+        "deducciones_art30": 8092623.12,
+        "deducciones_generales": 999999.99,
+        "deducciones_personales": 4029000.0,
+        "diferencia_retencion": 0.0,
+        "ganancia_neta_base": 14578376.89,
+        "impuesto_determinado": 2666142.65,
+        "impuesto_sobre_excedente": 291106.92,
+        "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+        "retencion_calculada": 1947257.33,
+        "retencion_informada": 1947257.33,
+        "retenciones_anteriores": 718885.32,
+        "total_ingresos": 23700000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 1000000.0,
+          "origen": "reconstruido_desde_base_y_deducciones",
+          "remuneraciones_con_aporte": 23700000.0,
+          "remuneraciones_otras_empresas": 1500000.0,
+          "remuneraciones_sin_aporte": 1500000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 27700000.0
+        },
+        "total_ingresos_usado": 27700000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 1078173.79,
+          "importe_fijo": 2375035.73,
+          "maximo": 20250339.0,
+          "minimo": 13500203.1,
+          "porcentaje": 27.0,
+          "tramo": 5
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1394000.0,
+        "ganancia_neta_fila35": 14578376.89,
+        "impuesto_calculado_excel": 2666142.65,
+        "inssjp": 246000.0,
+        "jubilacion": 902000.0,
+        "obra_social": 246000.0,
+        "porcentaje": 27.0,
+        "remuneraciones_con_aporte": 8200000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 1947257.33,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": false,
+      "estado": "referencia",
+      "mes": 3,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Marzo",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+          "estado": "INFORMATIVA"
+        }
+      ],
+      "veredicto": "INFORMATIVO"
+    },
+    {
+      "acumulado_usado": "Enero + Febrero + Marzo + Abril",
+      "calculo": {
+        "deducciones_art30": 10790164.16,
+        "deducciones_generales": 1333333.32,
+        "deducciones_personales": 5474000.0,
+        "diferencia_retencion": 0.0,
+        "ganancia_neta_base": 19602502.52,
+        "impuesto_determinado": 4022656.57,
+        "impuesto_sobre_excedente": 1647620.84,
+        "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+        "retencion_calculada": 1356513.92,
+        "retencion_informada": 1356513.92,
+        "retenciones_anteriores": 2666142.65,
+        "total_ingresos": 32200000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 1000000.0,
+          "origen": "reconstruido_desde_base_y_deducciones",
+          "remuneraciones_con_aporte": 32200000.0,
+          "remuneraciones_otras_empresas": 2000000.0,
+          "remuneraciones_sin_aporte": 2000000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 37200000.0
+        },
+        "total_ingresos_usado": 37200000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 6102299.42,
+          "importe_fijo": 2375035.73,
+          "maximo": 20250339.0,
+          "minimo": 13500203.1,
+          "porcentaje": 27.0,
+          "tramo": 5
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1445000.0,
+        "ganancia_neta_fila35": 19602502.52,
+        "impuesto_calculado_excel": 4022656.57,
+        "inssjp": 255000.0,
+        "jubilacion": 935000.0,
+        "obra_social": 255000.0,
+        "porcentaje": 27.0,
+        "remuneraciones_con_aporte": 8500000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 1356513.92,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": false,
+      "estado": "referencia",
+      "mes": 4,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Abril",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+          "estado": "INFORMATIVA"
+        }
+      ],
+      "veredicto": "INFORMATIVO"
+    },
+    {
+      "acumulado_usado": "Enero + Febrero + Marzo + Abril + Mayo",
+      "calculo": {
+        "deducciones_art30": 13487705.2,
+        "deducciones_generales": 1666666.65,
+        "deducciones_personales": 6970000.0,
+        "diferencia_retencion": 0.01,
+        "ganancia_neta_base": 24875628.15,
+        "impuesto_determinado": 5587503.46,
+        "impuesto_sobre_excedente": 1387586.75,
+        "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+        "retencion_calculada": 1564846.89,
+        "retencion_informada": 1564846.88,
+        "retenciones_anteriores": 4022656.57,
+        "total_ingresos": 41000000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 1000000.0,
+          "origen": "reconstruido_desde_base_y_deducciones",
+          "remuneraciones_con_aporte": 41000000.0,
+          "remuneraciones_otras_empresas": 2500000.0,
+          "remuneraciones_sin_aporte": 2500000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 47000000.0
+        },
+        "total_ingresos_usado": 47000000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 4625289.15,
+          "importe_fijo": 4199916.71,
+          "maximo": 27000451.0,
+          "minimo": 20250339.0,
+          "porcentaje": 30.0,
+          "tramo": 6
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.33,
+        "deducciones_personales": 1496000.0,
+        "ganancia_neta_fila35": 24875628.15,
+        "impuesto_calculado_excel": 5587503.45,
+        "inssjp": 264000.0,
+        "jubilacion": 968000.0,
+        "obra_social": 264000.0,
+        "porcentaje": 30.0,
+        "remuneraciones_con_aporte": 8800000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 1564846.88,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": false,
+      "estado": "referencia",
+      "mes": 5,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Mayo",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+          "estado": "INFORMATIVA"
+        }
+      ],
+      "veredicto": "INFORMATIVO"
+    },
+    {
+      "acumulado_usado": "Enero + Febrero + Marzo + Abril + Mayo + Junio",
+      "calculo": {
+        "deducciones_art30": 16185246.24,
+        "deducciones_generales": 2000000.0,
+        "deducciones_personales": 9095000.0,
+        "diferencia_retencion": 0.0,
+        "ganancia_neta_base": 35219753.76,
+        "impuesto_determinado": 9031864.24,
+        "impuesto_sobre_excedente": 1695503.87,
+        "origen_total_ingresos": "papel_trabajo",
+        "retencion_calculada": 3444360.79,
+        "retencion_informada": 3444360.79,
+        "retenciones_anteriores": 5587503.45,
+        "total_ingresos": 53500000.0,
+        "total_ingresos_composicion": {
+          "haberes_no_habituales": 3000000.0,
+          "origen": "papel_trabajo",
+          "remuneraciones_con_aporte": 53500000.0,
+          "remuneraciones_otras_empresas": 3000000.0,
+          "remuneraciones_sin_aporte": 3000000.0,
+          "sac_computable": 0.0,
+          "total_ingresos_usado": 62500000.0
+        },
+        "total_ingresos_usado": 62500000.0,
+        "tramo_escala": {
+          "excedente_sobre_minimo": 4844296.78,
+          "importe_fijo": 7336360.37,
+          "maximo": null,
+          "minimo": 30375456.98,
+          "porcentaje": 35.0,
+          "tramo": 8
+        }
+      },
+      "datos_entrada": {
+        "deducciones_art30": 2697541.04,
+        "deducciones_generales": 333333.35,
+        "deducciones_personales": 2125000.0,
+        "ganancia_neta_fila35": 35219753.76,
+        "impuesto_calculado_excel": 9031864.24,
+        "inssjp": 375000.0,
+        "jubilacion": 1375000.0,
+        "obra_social": 375000.0,
+        "porcentaje": 35.0,
+        "remuneraciones_con_aporte": 12500000.0,
+        "remuneraciones_sin_aporte": 500000.0,
+        "retencion_informada": 3444360.79,
+        "sac": 0.0
+      },
+      "es_periodo_auditado": true,
+      "estado": "calculado",
+      "mes": 6,
+      "metadata": {
+        "cliente": "PruebaIntegral",
+        "legajo": "303"
+      },
+      "modalidad_sac": "percibido",
+      "nombre_mes": "Junio",
+      "validaciones": [
+        {
+          "codigo": "V6_12VA_PARTE_ART30",
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V8_MODALIDAD_SAC",
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK"
+        },
+        {
+          "codigo": "V10_RETENCION",
+          "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+          "estado": "OK"
+        }
+      ],
+      "veredicto": "CORRECTO"
+    }
+  ],
+  "estado": "analisis_completado",
+  "metadata": {
+    "archivo": "Review_PruebaIntegral_Legajo_303_062026.xlsx",
+    "cliente": "PruebaIntegral",
+    "hoja": "Legajos",
+    "legajo": "303",
+    "mes_liquidacion": 6,
+    "periodo_fiscal": 2026
+  },
+  "snapshot": {
+    "advertencias": [
+      "SIRADIG no disponible en el Excel: analisis basico."
+    ],
+    "archivo_origen": "Review_PruebaIntegral_Legajo_303_062026.xlsx",
+    "cliente": "PruebaIntegral",
+    "cobertura_reporte": {
+      "criterio_porcentaje": "40% Excel actual + hasta 30% datos complementarios; el 30% restante corresponde a fuentes avanzadas aun no integradas.",
+      "datos_complementarios": [],
+      "datos_excel": [
+        "metadata_basica",
+        "acumuladores_mensuales",
+        "ganancia_neta_fila35",
+        "retencion_practicada",
+        "impuesto_calculado",
+        "porcentaje_aplicado",
+        "sac",
+        "remuneraciones_con_aporte",
+        "deducciones_art30"
+      ],
+      "datos_faltantes": [
+        "datos_cliente.cliente_cuit",
+        "datos_cliente.modalidad_sac",
+        "datos_cliente.modo_saldo_favor",
+        "datos_cliente.poliza_seguro_cobra_sobre_sac",
+        "datos_cliente.cct_default",
+        "datos_cliente.zona_geografica_default",
+        "datos_legajo.legajo_numero",
+        "datos_legajo.empleado_cuil",
+        "datos_legajo.fecha_ingreso",
+        "datos_legajo.fecha_egreso",
+        "datos_legajo.zona_geografica",
+        "datos_legajo.regimen_previsional",
+        "datos_legajo.cct_aplicable",
+        "datos_legajo.categoria",
+        "datos_legajo.situacion_revista",
+        "datos_legajo.cargas_familia_conyuge",
+        "datos_legajo.cargas_familia_cant_hijos",
+        "datos_legajo.cargas_familia_otras",
+        "datos_legajo.tiene_otros_empleadores",
+        "siradig_detallado",
+        "contexto_normativo_oficial",
+        "historial_retenciones_efectivas",
+        "novedades_mes",
+        "ajuste_final"
+      ],
+      "porcentaje_cobertura_aproximado": 40,
+      "tipo_analisis": "ANALISIS_BASICO",
+      "validaciones_ejecutables": [
+        "V6",
+        "V8"
+      ],
+      "validaciones_no_ejecutables": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V7",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21"
+      ]
+    },
+    "cobertura_validaciones": {
+      "evaluadas": 2,
+      "nivel_cobertura": "ANALISIS_BASICO",
+      "no_evaluadas": 19,
+      "total_catalogo": 21,
+      "validaciones": [
+        {
+          "afecta_veredicto": false,
+          "codigo": "V1",
+          "datos_faltantes": [
+            "papel_trabajo.ganancia_neta"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.ganancia_neta. Fuentes sugeridas: EXCEL.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "EXCEL"
+          ],
+          "nombre": "Sincronizacion fila 35 vs papel de trabajo",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V2",
+          "datos_faltantes": [
+            "sac_bruto_cobrado",
+            "sac_anulacion_provisiones",
+            "papel_trabajo.total_ingresos_composicion"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: sac_bruto_cobrado, sac_anulacion_provisiones, papel_trabajo.total_ingresos_composicion. Fuentes sugeridas: EXCEL, CONFIG_CLIENTE.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "EXCEL",
+            "CONFIG_CLIENTE"
+          ],
+          "nombre": "Composicion correcta del Total Ingresos",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V3",
+          "datos_faltantes": [
+            "papel_trabajo_completo"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo_completo. Fuentes sugeridas: EXCEL.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "EXCEL"
+          ],
+          "nombre": "Cadena aritmetica del papel de trabajo",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V4",
+          "datos_faltantes": [
+            "papel_trabajo.tramo_declarado",
+            "escala_art94_oficial_versionada"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.tramo_declarado, escala_art94_oficial_versionada. Fuentes sugeridas: EXCEL, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "EXCEL",
+            "NORMATIVA"
+          ],
+          "nombre": "Escala Art. 94 aplicada correctamente",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V5",
+          "datos_faltantes": [
+            "regimen_previsional",
+            "topes_previsionales_vigentes"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: regimen_previsional, topes_previsionales_vigentes. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS",
+            "NORMATIVA"
+          ],
+          "nombre": "Consistencia de aportes personales",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": true,
+          "codigo": "V6",
+          "datos_faltantes": [],
+          "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+          "estado": "OK",
+          "fuentes_sugeridas": [],
+          "nombre": "12va parte del Art. 30",
+          "origenes_datos": [
+            "EXCEL"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V7",
+          "datos_faltantes": [
+            "siradig_detallado",
+            "contexto_normativo.topes_por_rubro"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "SIRADIG",
+            "NORMATIVA"
+          ],
+          "nombre": "Familia de topes por rubro",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ],
+          "subvalidaciones": [
+            {
+              "codigo": "V7.a_gastos_medicos",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.b_cuota_medico_asistencial",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.c_gastos_educativos",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.d_servicios_domesticos",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.e_alquileres_inquilino",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.f_donaciones",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.g_seguros",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.h_intereses_hipotecarios",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            },
+            {
+              "codigo": "V7.i_metodo_imputacion",
+              "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: siradig_detallado, contexto_normativo.topes_por_rubro. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+              "estado": "NO_EVALUADA"
+            }
+          ]
+        },
+        {
+          "afecta_veredicto": true,
+          "codigo": "V8",
+          "datos_faltantes": [],
+          "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+          "estado": "OK",
+          "fuentes_sugeridas": [],
+          "nombre": "Coherencia de la modalidad SAC",
+          "origenes_datos": [
+            "EXCEL",
+            "INFERIDO"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V9",
+          "datos_faltantes": [
+            "config_cliente.poliza_seguro_cobra_sobre_sac"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: config_cliente.poliza_seguro_cobra_sobre_sac. Fuentes sugeridas: CONFIG_CLIENTE.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "CONFIG_CLIENTE"
+          ],
+          "nombre": "Sobreprima de seguro sobre SAC",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V10",
+          "datos_faltantes": [
+            "papel_trabajo.retencion_efectiva",
+            "config_cliente.modo_saldo_favor"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: papel_trabajo.retencion_efectiva, config_cliente.modo_saldo_favor. Fuentes sugeridas: CONFIG_CLIENTE, HISTORIAL_LIQUIDACIONES.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "CONFIG_CLIENTE",
+            "HISTORIAL_LIQUIDACIONES"
+          ],
+          "nombre": "Saldo a favor enmascarado",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V11",
+          "datos_faltantes": [
+            "novedades_mes.hnh",
+            "modalidad_hnh",
+            "distribucion_efectiva_por_mes"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: novedades_mes.hnh, modalidad_hnh, distribucion_efectiva_por_mes. Fuentes sugeridas: NOVEDADES, CONFIG_CLIENTE.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "NOVEDADES",
+            "CONFIG_CLIENTE"
+          ],
+          "nombre": "HNH prorrateado desde el mes de pago",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V12",
+          "datos_faltantes": [
+            "historial_retenciones",
+            "escala_art94_por_mes"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: historial_retenciones, escala_art94_por_mes. Fuentes sugeridas: HISTORIAL_LIQUIDACIONES, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "HISTORIAL_LIQUIDACIONES",
+            "NORMATIVA"
+          ],
+          "nombre": "Cambio de tramo intra-anio",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V13",
+          "datos_faltantes": [
+            "legajo_empleado.fecha_ingreso",
+            "legajo_empleado.fecha_egreso"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.fecha_ingreso, legajo_empleado.fecha_egreso. Fuentes sugeridas: MODULO_LEGAJOS.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS"
+          ],
+          "nombre": "Proporcionalizacion por ingreso o egreso",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V14",
+          "datos_faltantes": [
+            "legajo_empleado.otros_empleadores",
+            "siradig_detallado"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.otros_empleadores, siradig_detallado. Fuentes sugeridas: MODULO_LEGAJOS, SIRADIG.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS",
+            "SIRADIG"
+          ],
+          "nombre": "Multiempleo y agente de retencion unico",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V15",
+          "datos_faltantes": [
+            "legajo_empleado.zona_geografica",
+            "parametros_por_zona"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.zona_geografica, parametros_por_zona. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS",
+            "NORMATIVA"
+          ],
+          "nombre": "Zona geografica",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V16",
+          "datos_faltantes": [
+            "legajo_empleado.regimen_previsional",
+            "tabla_regimenes_previsionales"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: legajo_empleado.regimen_previsional, tabla_regimenes_previsionales. Fuentes sugeridas: MODULO_LEGAJOS, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS",
+            "NORMATIVA"
+          ],
+          "nombre": "Regimen previsional diferencial",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V17",
+          "datos_faltantes": [
+            "contexto_normativo.ripte",
+            "escala_art94_por_vigencia"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: contexto_normativo.ripte, escala_art94_por_vigencia. Fuentes sugeridas: NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "NORMATIVA"
+          ],
+          "nombre": "Actualizacion semestral RIPTE",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V18",
+          "datos_faltantes": [
+            "log_calculo.topes_aplicados",
+            "contexto_normativo.orden_topes"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: log_calculo.topes_aplicados, contexto_normativo.orden_topes. Fuentes sugeridas: SIRADIG, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "SIRADIG",
+            "NORMATIVA"
+          ],
+          "nombre": "Interaccion de topes de deducciones",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V19",
+          "datos_faltantes": [
+            "ajuste_final",
+            "siradig_definitivo",
+            "historial_retenciones"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: ajuste_final, siradig_definitivo, historial_retenciones. Fuentes sugeridas: HISTORIAL_LIQUIDACIONES, SIRADIG, NOVEDADES.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "HISTORIAL_LIQUIDACIONES",
+            "SIRADIG",
+            "NOVEDADES"
+          ],
+          "nombre": "Ajuste anual de diciembre",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V20",
+          "datos_faltantes": [
+            "ajuste_final.egreso",
+            "conceptos_egreso",
+            "parametros_indemnizatorios"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: ajuste_final.egreso, conceptos_egreso, parametros_indemnizatorios. Fuentes sugeridas: MODULO_LEGAJOS, NOVEDADES, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "MODULO_LEGAJOS",
+            "NOVEDADES",
+            "NORMATIVA"
+          ],
+          "nombre": "Liquidacion final por egreso",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        },
+        {
+          "afecta_veredicto": false,
+          "codigo": "V21",
+          "datos_faltantes": [
+            "novedades_mes.clasificacion_fiscal",
+            "fundamento_normativo_por_concepto"
+          ],
+          "detalle": "No se evaluo porque el reporte actual no informa de forma confiable: novedades_mes.clasificacion_fiscal, fundamento_normativo_por_concepto. Fuentes sugeridas: NOVEDADES, NORMATIVA.",
+          "estado": "NO_EVALUADA",
+          "fuentes_sugeridas": [
+            "NOVEDADES",
+            "NORMATIVA"
+          ],
+          "nombre": "Exenciones Art. 26 LIG",
+          "origenes_datos": [
+            "NO_DISPONIBLE"
+          ]
+        }
+      ],
+      "version": "CONTROLADOR_GANANCIAS_1.0_2026-07"
+    },
+    "contexto_complementario": {
+      "campos_faltantes": [
+        "datos_cliente.cliente_cuit",
+        "datos_cliente.modalidad_sac",
+        "datos_cliente.modo_saldo_favor",
+        "datos_cliente.poliza_seguro_cobra_sobre_sac",
+        "datos_cliente.cct_default",
+        "datos_cliente.zona_geografica_default",
+        "datos_legajo.legajo_numero",
+        "datos_legajo.empleado_cuil",
+        "datos_legajo.fecha_ingreso",
+        "datos_legajo.fecha_egreso",
+        "datos_legajo.zona_geografica",
+        "datos_legajo.regimen_previsional",
+        "datos_legajo.cct_aplicable",
+        "datos_legajo.categoria",
+        "datos_legajo.situacion_revista",
+        "datos_legajo.cargas_familia_conyuge",
+        "datos_legajo.cargas_familia_cant_hijos",
+        "datos_legajo.cargas_familia_otras",
+        "datos_legajo.tiene_otros_empleadores"
+      ],
+      "campos_informados": [],
+      "datos_cliente": {},
+      "datos_contexto": {
+        "fuente_datos": "manual"
+      },
+      "datos_legajo": {},
+      "origen": "MANUAL"
+    },
+    "controles_tecnicos": [
+      {
+        "afecta_veredicto": true,
+        "codigo": "CTRL_CONCILIACION_RETENCION",
+        "codigo_legacy": "V10_RETENCION",
+        "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+        "estado": "OK"
+      },
+      {
+        "afecta_veredicto": false,
+        "bruto_mensual": 12500000.0,
+        "codigo": "CTRL_TOPE_LCT_35",
+        "codigo_legacy": "V11_TOPE_LCT_35",
+        "detalle": "La retencion calculada no supera el 35% del bruto mensual.",
+        "estado": "OK",
+        "excedente_sobre_tope": 0.0,
+        "retencion_calculada": 3444360.79,
+        "tope_35": 4375000.0
+      }
+    ],
+    "detalle_mensual": [
+      {
+        "acumulado_usado": "Enero",
+        "calculo": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1275000.0,
+          "diferencia_retencion": 0.0,
+          "ganancia_neta_base": 4194125.63,
+          "impuesto_determinado": 242469.07,
+          "impuesto_sobre_excedente": 73716.27,
+          "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+          "retencion_calculada": 242469.07,
+          "retencion_informada": 242469.07,
+          "retenciones_anteriores": 0.0,
+          "total_ingresos": 7500000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 0.0,
+            "origen": "reconstruido_desde_base_y_deducciones",
+            "remuneraciones_con_aporte": 7500000.0,
+            "remuneraciones_otras_empresas": 500000.0,
+            "remuneraciones_sin_aporte": 500000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 8500000.0
+          },
+          "total_ingresos_usado": 8500000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 819069.63,
+            "importe_fijo": 168752.8,
+            "maximo": 6750113.0,
+            "minimo": 3375056.0,
+            "porcentaje": 9.0,
+            "tramo": 2
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1275000.0,
+          "ganancia_neta_fila35": 4194125.63,
+          "impuesto_calculado_excel": 242469.07,
+          "inssjp": 225000.0,
+          "jubilacion": 825000.0,
+          "obra_social": 225000.0,
+          "porcentaje": 9.0,
+          "remuneraciones_con_aporte": 7500000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 242469.07,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": false,
+        "estado": "referencia",
+        "mes": 1,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Enero",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+            "estado": "INFORMATIVA"
+          }
+        ],
+        "veredicto": "INFORMATIVO"
+      },
+      {
+        "acumulado_usado": "Enero + Febrero",
+        "calculo": {
+          "deducciones_art30": 5395082.08,
+          "deducciones_generales": 666666.66,
+          "deducciones_personales": 2635000.0,
+          "diferencia_retencion": 0.0,
+          "ganancia_neta_base": 8803251.26,
+          "impuesto_determinado": 718885.32,
+          "impuesto_sobre_excedente": 246376.59,
+          "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+          "retencion_calculada": 476416.25,
+          "retencion_informada": 476416.25,
+          "retenciones_anteriores": 242469.07,
+          "total_ingresos": 15500000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 0.0,
+            "origen": "reconstruido_desde_base_y_deducciones",
+            "remuneraciones_con_aporte": 15500000.0,
+            "remuneraciones_otras_empresas": 1000000.0,
+            "remuneraciones_sin_aporte": 1000000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 17500000.0
+          },
+          "total_ingresos_usado": 17500000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 2053138.26,
+            "importe_fijo": 472508.73,
+            "maximo": 10125170.0,
+            "minimo": 6750113.0,
+            "porcentaje": 12.0,
+            "tramo": 3
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1360000.0,
+          "ganancia_neta_fila35": 8803251.26,
+          "impuesto_calculado_excel": 718885.32,
+          "inssjp": 240000.0,
+          "jubilacion": 880000.0,
+          "obra_social": 240000.0,
+          "porcentaje": 12.0,
+          "remuneraciones_con_aporte": 8000000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 476416.25,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": false,
+        "estado": "referencia",
+        "mes": 2,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Febrero",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+            "estado": "INFORMATIVA"
+          }
+        ],
+        "veredicto": "INFORMATIVO"
+      },
+      {
+        "acumulado_usado": "Enero + Febrero + Marzo",
+        "calculo": {
+          "deducciones_art30": 8092623.12,
+          "deducciones_generales": 999999.99,
+          "deducciones_personales": 4029000.0,
+          "diferencia_retencion": 0.0,
+          "ganancia_neta_base": 14578376.89,
+          "impuesto_determinado": 2666142.65,
+          "impuesto_sobre_excedente": 291106.92,
+          "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+          "retencion_calculada": 1947257.33,
+          "retencion_informada": 1947257.33,
+          "retenciones_anteriores": 718885.32,
+          "total_ingresos": 23700000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 1000000.0,
+            "origen": "reconstruido_desde_base_y_deducciones",
+            "remuneraciones_con_aporte": 23700000.0,
+            "remuneraciones_otras_empresas": 1500000.0,
+            "remuneraciones_sin_aporte": 1500000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 27700000.0
+          },
+          "total_ingresos_usado": 27700000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 1078173.79,
+            "importe_fijo": 2375035.73,
+            "maximo": 20250339.0,
+            "minimo": 13500203.1,
+            "porcentaje": 27.0,
+            "tramo": 5
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1394000.0,
+          "ganancia_neta_fila35": 14578376.89,
+          "impuesto_calculado_excel": 2666142.65,
+          "inssjp": 246000.0,
+          "jubilacion": 902000.0,
+          "obra_social": 246000.0,
+          "porcentaje": 27.0,
+          "remuneraciones_con_aporte": 8200000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 1947257.33,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": false,
+        "estado": "referencia",
+        "mes": 3,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Marzo",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+            "estado": "INFORMATIVA"
+          }
+        ],
+        "veredicto": "INFORMATIVO"
+      },
+      {
+        "acumulado_usado": "Enero + Febrero + Marzo + Abril",
+        "calculo": {
+          "deducciones_art30": 10790164.16,
+          "deducciones_generales": 1333333.32,
+          "deducciones_personales": 5474000.0,
+          "diferencia_retencion": 0.0,
+          "ganancia_neta_base": 19602502.52,
+          "impuesto_determinado": 4022656.57,
+          "impuesto_sobre_excedente": 1647620.84,
+          "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+          "retencion_calculada": 1356513.92,
+          "retencion_informada": 1356513.92,
+          "retenciones_anteriores": 2666142.65,
+          "total_ingresos": 32200000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 1000000.0,
+            "origen": "reconstruido_desde_base_y_deducciones",
+            "remuneraciones_con_aporte": 32200000.0,
+            "remuneraciones_otras_empresas": 2000000.0,
+            "remuneraciones_sin_aporte": 2000000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 37200000.0
+          },
+          "total_ingresos_usado": 37200000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 6102299.42,
+            "importe_fijo": 2375035.73,
+            "maximo": 20250339.0,
+            "minimo": 13500203.1,
+            "porcentaje": 27.0,
+            "tramo": 5
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1445000.0,
+          "ganancia_neta_fila35": 19602502.52,
+          "impuesto_calculado_excel": 4022656.57,
+          "inssjp": 255000.0,
+          "jubilacion": 935000.0,
+          "obra_social": 255000.0,
+          "porcentaje": 27.0,
+          "remuneraciones_con_aporte": 8500000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 1356513.92,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": false,
+        "estado": "referencia",
+        "mes": 4,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Abril",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+            "estado": "INFORMATIVA"
+          }
+        ],
+        "veredicto": "INFORMATIVO"
+      },
+      {
+        "acumulado_usado": "Enero + Febrero + Marzo + Abril + Mayo",
+        "calculo": {
+          "deducciones_art30": 13487705.2,
+          "deducciones_generales": 1666666.65,
+          "deducciones_personales": 6970000.0,
+          "diferencia_retencion": 0.01,
+          "ganancia_neta_base": 24875628.15,
+          "impuesto_determinado": 5587503.46,
+          "impuesto_sobre_excedente": 1387586.75,
+          "origen_total_ingresos": "reconstruido_desde_base_y_deducciones",
+          "retencion_calculada": 1564846.89,
+          "retencion_informada": 1564846.88,
+          "retenciones_anteriores": 4022656.57,
+          "total_ingresos": 41000000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 1000000.0,
+            "origen": "reconstruido_desde_base_y_deducciones",
+            "remuneraciones_con_aporte": 41000000.0,
+            "remuneraciones_otras_empresas": 2500000.0,
+            "remuneraciones_sin_aporte": 2500000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 47000000.0
+          },
+          "total_ingresos_usado": 47000000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 4625289.15,
+            "importe_fijo": 4199916.71,
+            "maximo": 27000451.0,
+            "minimo": 20250339.0,
+            "porcentaje": 30.0,
+            "tramo": 6
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.33,
+          "deducciones_personales": 1496000.0,
+          "ganancia_neta_fila35": 24875628.15,
+          "impuesto_calculado_excel": 5587503.45,
+          "inssjp": 264000.0,
+          "jubilacion": 968000.0,
+          "obra_social": 264000.0,
+          "porcentaje": 30.0,
+          "remuneraciones_con_aporte": 8800000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 1564846.88,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": false,
+        "estado": "referencia",
+        "mes": 5,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Mayo",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "Comparacion mensual de referencia. La escala cargada corresponde al periodo liquidado del archivo, por lo que este corte anterior no determina un error critico.",
+            "estado": "INFORMATIVA"
+          }
+        ],
+        "veredicto": "INFORMATIVO"
+      },
+      {
+        "acumulado_usado": "Enero + Febrero + Marzo + Abril + Mayo + Junio",
+        "calculo": {
+          "deducciones_art30": 16185246.24,
+          "deducciones_generales": 2000000.0,
+          "deducciones_personales": 9095000.0,
+          "diferencia_retencion": 0.0,
+          "ganancia_neta_base": 35219753.76,
+          "impuesto_determinado": 9031864.24,
+          "impuesto_sobre_excedente": 1695503.87,
+          "origen_total_ingresos": "papel_trabajo",
+          "retencion_calculada": 3444360.79,
+          "retencion_informada": 3444360.79,
+          "retenciones_anteriores": 5587503.45,
+          "total_ingresos": 53500000.0,
+          "total_ingresos_composicion": {
+            "haberes_no_habituales": 3000000.0,
+            "origen": "papel_trabajo",
+            "remuneraciones_con_aporte": 53500000.0,
+            "remuneraciones_otras_empresas": 3000000.0,
+            "remuneraciones_sin_aporte": 3000000.0,
+            "sac_computable": 0.0,
+            "total_ingresos_usado": 62500000.0
+          },
+          "total_ingresos_usado": 62500000.0,
+          "tramo_escala": {
+            "excedente_sobre_minimo": 4844296.78,
+            "importe_fijo": 7336360.37,
+            "maximo": null,
+            "minimo": 30375456.98,
+            "porcentaje": 35.0,
+            "tramo": 8
+          }
+        },
+        "datos_entrada": {
+          "deducciones_art30": 2697541.04,
+          "deducciones_generales": 333333.35,
+          "deducciones_personales": 2125000.0,
+          "ganancia_neta_fila35": 35219753.76,
+          "impuesto_calculado_excel": 9031864.24,
+          "inssjp": 375000.0,
+          "jubilacion": 1375000.0,
+          "obra_social": 375000.0,
+          "porcentaje": 35.0,
+          "remuneraciones_con_aporte": 12500000.0,
+          "remuneraciones_sin_aporte": 500000.0,
+          "retencion_informada": 3444360.79,
+          "sac": 0.0
+        },
+        "es_periodo_auditado": true,
+        "estado": "calculado",
+        "mes": 6,
+        "metadata": {
+          "cliente": "PruebaIntegral",
+          "legajo": "303"
+        },
+        "modalidad_sac": "percibido",
+        "nombre_mes": "Junio",
+        "validaciones": [
+          {
+            "codigo": "V6_12VA_PARTE_ART30",
+            "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V8_MODALIDAD_SAC",
+            "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+            "estado": "OK"
+          },
+          {
+            "codigo": "V10_RETENCION",
+            "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+            "estado": "OK"
+          }
+        ],
+        "veredicto": "CORRECTO"
+      }
+    ],
+    "escala_art94_version": "ART94_2026_S1_SPEC2_REFERENCIA",
+    "legajo": "303",
+    "modalidad_sac": "percibido",
+    "motor_version": "2.0.0-ANALISIS_BASICO",
+    "origen": "AUDITORIA_EXCEL",
+    "pasos_motor": [
+      {
+        "estado": "CALCULADO",
+        "nombre": "Ganancia Bruta",
+        "numero": 1,
+        "valor": 62500000.0
+      },
+      {
+        "estado": "CALCULADO",
+        "nombre": "Descuentos de Ley",
+        "numero": 2,
+        "valor": 9095000.0
+      },
+      {
+        "estado": "CALCULADO",
+        "nombre": "Ganancia Neta",
+        "numero": 3,
+        "valor": 35219753.76
+      },
+      {
+        "estado": "PARCIAL_MVP",
+        "nombre": "Deducciones Generales",
+        "numero": 4,
+        "valor": 2000000.0
+      },
+      {
+        "estado": "CALCULADO",
+        "nombre": "Deducciones Personales Art. 30",
+        "numero": 5,
+        "valor": 16185246.24
+      },
+      {
+        "estado": "CALCULADO",
+        "nombre": "Impuesto Determinado",
+        "numero": 6,
+        "valor": 9031864.24
+      },
+      {
+        "estado": "CALCULADO",
+        "nombre": "Retencion del Mes",
+        "numero": 7,
+        "valor": 3444360.79
+      },
+      {
+        "estado": "EVALUADO",
+        "nombre": "Tope LCT 35%",
+        "numero": 8,
+        "valor": 4375000.0
+      },
+      {
+        "estado": "NO_EVALUADO",
+        "nombre": "Retencion Neta",
+        "numero": 9,
+        "valor": null
+      }
+    ],
+    "periodo": "2026-06",
+    "precondiciones": {
+      "acumuladores": "CARGADOS_DESDE_EXCEL",
+      "escala_art94": "DISPONIBLE",
+      "novedades_periodo": "LEIDAS_DESDE_ACUMULADORES_EXCEL",
+      "parametros_art30": "DISPONIBLES",
+      "siradig": "NO_DISPONIBLE_EN_EXCEL_ANALISIS_BASICO",
+      "topes_siradig": "NO_EVALUADOS_EN_MVP"
+    },
+    "resumen": {
+      "diferencia_retencion": 0.0,
+      "ganancia_neta_base": 35219753.76,
+      "impuesto_determinado": 9031864.24,
+      "retencion_calculada": 3444360.79,
+      "retencion_informada": 3444360.79,
+      "total_ingresos_usado": 62500000.0
+    },
+    "tipo_analisis": "ANALISIS_BASICO",
+    "validaciones": [
+      {
+        "codigo": "V6_12VA_PARTE_ART30",
+        "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+        "estado": "OK"
+      },
+      {
+        "codigo": "V8_MODALIDAD_SAC",
+        "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+        "estado": "OK"
+      },
+      {
+        "codigo": "V10_RETENCION",
+        "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+        "estado": "OK"
+      },
+      {
+        "bruto_mensual": 12500000.0,
+        "codigo": "V11_TOPE_LCT_35",
+        "detalle": "La retencion calculada no supera el 35% del bruto mensual.",
+        "estado": "OK",
+        "excedente_sobre_tope": 0.0,
+        "retencion_calculada": 3444360.79,
+        "tope_35": 4375000.0
+      }
+    ],
+    "veredicto": "CORRECTO"
+  },
+  "tipo_analisis": "ANALISIS_BASICO",
+  "validaciones": [
+    {
+      "codigo": "V6_12VA_PARTE_ART30",
+      "detalle": "La 12va parte coincide con (ganancia no imponible + cargas de familia + deduccion especial) / 12 en todos los meses liquidados.",
+      "estado": "OK"
+    },
+    {
+      "codigo": "V8_MODALIDAD_SAC",
+      "detalle": "Modalidad percibido, confianza alta. La fila SAC solo contiene valores nulos o residuos de redondeo en los meses transcurridos; no se observa provisionamiento mensual.",
+      "estado": "OK"
+    },
+    {
+      "codigo": "V10_RETENCION",
+      "detalle": "La retencion calculada coincide con el Excel dentro de la tolerancia; diferencia 0.00.",
+      "estado": "OK"
+    },
+    {
+      "bruto_mensual": 12500000.0,
+      "codigo": "V11_TOPE_LCT_35",
+      "detalle": "La retencion calculada no supera el 35% del bruto mensual.",
+      "estado": "OK",
+      "excedente_sobre_tope": 0.0,
+      "retencion_calculada": 3444360.79,
+      "tope_35": 4375000.0
+    }
+  ],
+  "veredicto": "CORRECTO"
+}

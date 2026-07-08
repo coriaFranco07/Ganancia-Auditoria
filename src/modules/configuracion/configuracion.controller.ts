@@ -1,0 +1,2 @@
+import { Controller, Get } from '@nestjs/common';
+@Controller('configuracion')export class ConfiguracionController{@Get()obtener(){return{tolerancia:Number(process.env.TOLERANCIA_REDONDEO??'0.05'),version_motor:'2.1.0-ANALISIS_BASICO_NODE',version_escala:'ART94_2026_S1_SPEC2_REFERENCIA',estado_fuentes:{EXCEL:'DISPONIBLE',MANUAL:'DISPONIBLE',MONGODB:'DISPONIBLE',SIRADIG:'NO_INTEGRADA',NORMATIVA_OFICIAL:'PENDIENTE_VALIDACION'}};}}
